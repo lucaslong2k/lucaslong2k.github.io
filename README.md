@@ -4,8 +4,8 @@ Personal profile website of **Minh Hien**, a self-taught, AI-native full-stack d
 
 - Website: [lucaslong.id.vn](https://lucaslong.id.vn/)
 - GitHub Pages: [lucaslong2k.github.io](https://lucaslong2k.github.io/)
-- GitHub: [github.com/minhhi3n](https://github.com/minhhi3n)
-- Email: [minhhi3n@gmail.com](mailto:minhhi3n@gmail.com)
+- GitHub: [github.com/lucaslong2k](https://github.com/lucaslong2k)
+- Email: [lucaslong2k@gmail.com](mailto:lucaslong2k@gmail.com)
 
 ## Stack
 

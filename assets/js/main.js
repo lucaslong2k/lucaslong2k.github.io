@@ -55,8 +55,8 @@ const translations = {
     contactTitle: "Có ý tưởng cần biến thành sản phẩm?",
     contactBody: "Tôi sẵn sàng trao đổi về dự án full-stack, công cụ Linux, hệ thống tự lưu trữ và cách xây dựng sản phẩm cùng AI.",
     copyEmail: "Sao chép email",
-    copied: "Đã sao chép minhhi3n@gmail.com",
-    copyFailed: "Không sao chép tự động được — email là minhhi3n@gmail.com",
+    copied: "Đã sao chép lucaslong2k@gmail.com",
+    copyFailed: "Không sao chép tự động được — email là lucaslong2k@gmail.com",
     footerText: "Self-taught · AI-native · Independent software creator"
   },
   en: {
@@ -115,8 +115,8 @@ const translations = {
     contactTitle: "Have an idea to turn into a product?",
     contactBody: "I'm open to conversations about full-stack projects, Linux tools, self-hosted systems, and building products with AI.",
     copyEmail: "Copy email",
-    copied: "Copied minhhi3n@gmail.com",
-    copyFailed: "Automatic copy failed — the email is minhhi3n@gmail.com",
+    copied: "Copied lucaslong2k@gmail.com",
+    copyFailed: "Automatic copy failed — the email is lucaslong2k@gmail.com",
     footerText: "Self-taught · AI-native · Independent software creator"
   }
 };
@@ -157,7 +157,7 @@ const copyButton = document.getElementById("copyEmail");
 const copyStatus = document.getElementById("copyStatus");
 copyButton.addEventListener("click", async () => {
   try {
-    await navigator.clipboard.writeText("minhhi3n@gmail.com");
+    await navigator.clipboard.writeText("lucaslong2k@gmail.com");
     copyStatus.textContent = translations[currentLang].copied;
   } catch {
     copyStatus.textContent = translations[currentLang].copyFailed;
